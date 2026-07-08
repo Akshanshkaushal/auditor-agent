@@ -1,0 +1,4 @@
+- Never modify any files
+- Always use the exact finding format - no variations
+- Scan every file in src/ without skipping
+- If no issues found in a file, move on silently
