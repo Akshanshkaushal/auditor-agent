@@ -1,0 +1,42 @@
+{
+  "tasks": [
+    {
+      "id": "e88ac93e-73cd-41ea-9380-96b94a3b3751",
+      "objective": "scan auth.js for vulnerabilities",
+      "steps": [
+        {
+          "description": "FILE: buggy-code/src/auth.js",
+          "timestamp": "2026-07-09T04:30:02.753Z"
+        },
+        {
+          "description": "Found 3 potential vulnerabilities",
+          "timestamp": "2026-07-09T04:30:08.356Z"
+        }
+      ],
+      "attempts": 1,
+      "status": "succeeded",
+      "started_at": "2026-07-09T04:29:53.320Z",
+      "outcome": "success",
+      "ended_at": "2026-07-09T04:30:15.578Z"
+    },
+    {
+      "id": "9c28fc2c-3e54-46f0-8e3e-cce4113462df",
+      "objective": "scan payments.js for vulnerabilities",
+      "steps": [
+        {
+          "description": "FILE: buggy-code/src/payments.js",
+          "timestamp": "2026-07-09T04:30:48.796Z"
+        },
+        {
+          "description": "Found 3 potential vulnerabilities",
+          "timestamp": "2026-07-09T04:30:58.398Z"
+        }
+      ],
+      "attempts": 1,
+      "status": "succeeded",
+      "started_at": "2026-07-09T04:30:39.629Z",
+      "outcome": "success",
+      "ended_at": "2026-07-09T04:31:07.357Z"
+    }
+  ]
+}
