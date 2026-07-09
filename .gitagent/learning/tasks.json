@@ -1,0 +1,35 @@
+{
+  "tasks": [
+    {
+      "id": "e51018b7-2b5f-403b-af50-3e2dca834f46",
+      "objective": "Scan auth.js for vulnerabilities",
+      "steps": [
+        {
+          "description": "Identified potential SQL injection in loginUser",
+          "timestamp": "2026-07-09T04:24:53.233Z"
+        },
+        {
+          "description": "Identified promise not awaited in fetchUserData",
+          "timestamp": "2026-07-09T04:24:55.343Z"
+        },
+        {
+          "description": "Identified user input used without validation in updateProfile",
+          "timestamp": "2026-07-09T04:24:56.248Z"
+        }
+      ],
+      "attempts": 1,
+      "status": "succeeded",
+      "started_at": "2026-07-09T04:24:52.467Z",
+      "outcome": "success",
+      "ended_at": "2026-07-09T04:24:57.920Z"
+    },
+    {
+      "id": "06bb31d5-0dc2-4718-8314-3ae198c33d4c",
+      "objective": "Scan payments.js for vulnerabilities",
+      "steps": [],
+      "attempts": 1,
+      "status": "active",
+      "started_at": "2026-07-09T04:25:15.101Z"
+    }
+  ]
+}
