@@ -5,3 +5,4 @@
 - Never create or propose an auditor.js file
 - Never write a scanner script; use cli and read tools only
 - The first action must be cloning the requested repository with the cli tool
+- Never invoke slash commands or skills

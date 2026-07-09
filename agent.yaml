@@ -11,6 +11,8 @@ tools:
   - cli
   - read
 
+skills: []
+
 runtime:
   max_turns: 20
   timeout: 120
